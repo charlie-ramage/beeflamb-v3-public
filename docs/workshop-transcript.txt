@@ -1,0 +1,870 @@
+Blake Ramage  0:03  
+Um, yeah. So basically, the way I'm thinking about it, it's partly started with the conversation around the nav. You know, we need a new nav, but then, and then flight provided some UX kind of views on that. But it was purely from a UX perspective, not in terms of thinking the whole way through a user journey. And so I found that the segmentation stuff you had from lasso really interesting and helpful, and starting to think about those people and some of the things that they need, or have said that they want, and that kind of side of things. So yeah, I thought I'd just like go with some hypothesis, kind of leading questions, and then get feedback and discussion, and then if I've missed something, or you can use the site in a way that I'm not familiar with, or whatever, because I've signed up and done the meal planner. But I didn't quite see how that works exactly. So there's some stuff I can ask you about. I guess I couldn't get them to go into the day. I don't know if that's a bug or anyway, so anyway, but we'll so I'll go through those things and then, yeah, so the first one I started with, and all of this is for discussion, the what's for dinner. Parent theory this. This is the theory I'm going to run by you. Most meat loving family parents arrive at the site with a cut of meat already purchased, looking for quick inspiration on what to make tonight. So I've got a number of these so and they can be wrong. There's just like, you know, the reason for thinking this is that 60% in your segmentation data, 60 61% said they're seeking new recipes and inspiration. They eat beef once, twice a week. It's routine, value, convenience and their time poor. On our current experience, there's no like, I have beef mints. What can I make with it? Do you know, I mean, I'd have to search beef mints, but then it's like, I've got, what am I getting back? So it's because your whole site is really orientated around the search functionality. Yeah, so it's quite a like. It's not like, I arrive and I say, got Vince mint? You know, beef, like a stewing steak, or whatever it might be along the bottom. And then I click one, and I see the easy recipes, and can filter on how much time each one takes or whatever. Like that. It's like I have to go and search something, you know what I mean. So I'm just starting to wonder how we might think about the way that people interact with the site in a different way, and this was the first one. So, yeah, I have beef mints. What can I make? Search requires knowing what you want, and I didn't find the filtering super like, it's not fair, yeah, yeah. So does this match what you know? You could probably, I probably thought though you can be blunt,
+
+Speaker 1  3:00  
+yeah, you can be harsh. It's yeah, don't worry about being
+
+Blake Ramage  3:07  
+polite. But I think partly why I don't need to say it is because everyone thinks it sounds like I just tell you something you already know. But you know what I mean.
+
+Speaker 2  3:16  
+Would it be helpful? I know we were hoping to have a whiteboard, yeah? But if I got some a three, just some shapes, yeah, it sounds good. Um, yeah, I'm not sure whether you wanted me to write
+
+Speaker 3  3:27  
+down that reinforces all the searches that we see in Algolia that runs the back of the function, which is all cuts of meat and things like that. So like for six months last year, including throughout summer, yeah, one of our biggest search terms was gravy beef, Yeah, amazing. So that says to me that people have got a cut Yeah, and they're looking for something to do with it, 100% and then they're searching for it, and what pops up, yeah, can be a varying degrees of quality,
+
+Blake Ramage  3:58  
+100% Yeah, yeah, yeah. Yeah, and that's useful. Like, one of my questions was around, if we have data from the searchers, because it is the primary
+
+Unknown Speaker  4:09  
+our goalie only gives us up to three months, is that right? I feel like that's about right. I think the last three months, and we can't go much further, really, yeah,
+
+Speaker 4  4:20  
+they're putting aside the signals which and work that everyone's done to try and narrow down who is our what is our bald slide target? Yeah, it's not, it's actually a big it's still a mass audience, yeah? But you know, your point is valid in that there really are two types of people who bought a cup, yeah, and looking for how to cook it, yeah, and people who are looking for inspiration to do for their shopping, yeah, and you know, so the recipe might dictate what they buy, 100% and then there's only two possible scenarios, right? That's right, but there's also different skill levels. So I'm much less skilled at cooking than my wife, so being able to go like, Oh, easy recipes. Do you know what I mean, like a button?
+
+Speaker 3  5:05  
+Why the easy recipe is, which is actually just a category tag that, for some reason, is appearing at the top of the thing. And I think it's from the SEO work that creative cue are doing. It's never appeared at the top of our top 10 before.
+
+Blake Ramage  5:21  
+All right, in terms of search, do you mean, yeah, right, because I because it's not in your menu, yes, menu. So it's one. So people are now searching easy recipes, and
+
+Speaker 3  5:30  
+that one's coming up, okay? It's one of the category tags at the bottom. Yeah, bottom of the page. We don't have an actual landing page for it. It's just
+
+Unknown Speaker  5:38  
+this kind of don't paid search for it.
+
+Blake Ramage  5:43  
+But sorry, that's another hypothesis, and we'll get to that. Right? So should we stay with this? One does that? But you're right. There's you've got to cut or you don't. And so what are the journeys for the people on those two? So yeah, the theory here, yeah, as I said, got to cut a meat already. Maybe that's for the so then the question is, sorry, I'm going to
+
+Speaker 4  6:06  
+be really careful don't keep doing this, but that if we gave we made that sort of more specific, because, you know, all the options are, as far as cuts are concerned, that would be epically good data for the industry as well.
+
+Speaker 3  6:22  
+If we were able to get hold of what the supermarkets were selling at the same time, you'd be able to match it up, yeah, which would be an absolute dream, but yeah.
+
+Speaker 2  6:35  
+Anyway, yeah, um, yes, dream scenario, yeah, dream scenario. Sorry, so what was that like? User Group called,
+
+Blake Ramage  6:50  
+well, I called it the what's for dinner. Perrin, but that's just made up. Yeah.
+
+Speaker 2  6:55  
+Okay, cool, the what's for dinner, period. I Oh,
+
+Blake Ramage  7:05  
+nice. And it's arriving with Academy already looking for quick inspiration on what to do with it. So my discussion prompts for this was, you know, is that true? Because I didn't know that about the search done. It sounds like it is. And, you know, how does the site serve this need already? Well, it sounds like just through search, and what are the other ways that we could serve this need? I think a big thing, like, like it is creating when someone arrives, they often have a reason. It's a very active I often say this with with with Web. Web is very active. I've come for a reason, and so having it really easy to see a journey or a path into addressing My reason is super, super helpful. And I think that creates more resonance of like, just less friction. Of like, I can go there and I can see that because I find it a little bit, sorry, we're getting distracted, a little bit hard to figure out how I would really make the most of the site myself, you know. And then that there's probably others in that boat. I think
+
+Speaker 2  8:12  
+it depends on your in as well, a little bit because we get, I mean, yeah, there's a lot of traffic to the homepage, but there's also people coming in through articles and recipes. And I would say that, yeah, the journey, particularly through a listicle, which we're having quite a bit of success with, is quite different to if you're just gonna go to the homepage and
+
+Speaker 3  8:39  
+assume you've come to the home page, I still think there's quite a lot of decision fatigue that can happen, like you suddenly going, Well, yeah, and you open the net if you don't have a cat, if you don't have kind of me, and you're looking for inspiration, yeah, Yeah.
+
+Blake Ramage  9:01  
+So talk to me a little bit about how people you mentioned different pathways, and can you just talk a little bit more about the different pathways people use to arrive at the site? I think
+
+Unknown Speaker  9:13  
+Kirsten probably knows more than the
+
+Speaker 3  9:16  
+nutrition articles. There's the Learn articles, which are tips and tricks listicles like
+
+Unknown Speaker  9:26  
+collections of like,
+
+Speaker 3  9:27  
+we've got national Lamb Day coming up. So here's, here's eight dishes for you to celebrate National Lamb Day with. Yeah, it goes out in social that goes out in EDMS, and people come through to a smaller list with the option to click through to that recipe or some more targeted articles and things down the bottom. And we find that people who come in through those tend to spend longer on site right Gotcha.
+
+Speaker 2  9:52  
+And then we also have like on social comment, stroganoff, and we'll send you the link to the recipe. So those people coming from social like DMS, but then, yeah, we've got
+
+Speaker 3  10:10  
+landing pages and collections and mysticals and all sorts.
+
+Speaker 4  10:16  
+There's, you know, there's content, you know, there's paid search, organic search, which might be recipe specific, so we'll be dropping them straight so they're not landing on the home page. They're landing on the sort of beef, strong enough recipe that they've seen as a result of them searching beef stroganoff. So they're going straight to the recipe that they're seeking.
+
+Speaker 3  10:36  
+Three years ago, that was how people came to the site, quite regularly we're searching for a specific recipe. And over the last few years, I've seen them change from searching for a recipe to search into an idea, like easy mince, quick mince recipes.
+
+Speaker 2  10:54  
+Or we've changed my strategy as well. So whereas, like we would put money put spend behind, like easy mince recipes or cut specific, or even recipe specific. Now we're kind of the idea is that we go broader with our paid strategy and even our SEO, and try and intercept people who might be choosing chicken. Yeah, right. So it's like dinner ideas, yeah, and we want them to choose, like before land that's that's also been a bit of a shift in thinking also around the how tos. So those how to landing pages, how to cook a perfect steak. They're kind of our our top content, yeah, and even content on social web, the How to so
+
+Speaker 4  11:49  
+and the email right in the email stuff, we're still doing specific recipe inspiration in the emails,
+
+Unknown Speaker  11:55  
+collections and listicles are in those as well.
+
+Speaker 2  11:59  
+Yeah, there's loads of recipe specific stuff still, but just kind of stepping back and taking a broader, more strategic approach. I guess over the last couple of years,
+
+Speaker 4  12:10  
+one of the insights, and it was Jimmy from LA Sue's insight, which I still think holds true, is that thinking about, you know, ultimately, his insight was what our job is to actually kind of de risk fucking it up. Yeah, you know that we can make your experience of beef and lamb really good, yeah, then you're more likely to come back for more I'm saying, and because it's actually not an inexpensive thing to buy. Yeah, if you spend, you know, spending, you know, $50 kilo on a airline steak or whatever, and I mean, then, you know, you have a bad experience, you're not going to do that again. Yeah, yeah. So enabling people to have a really great red meat experience, it's kind of our still, that's our purpose, right on buying and cooking and
+
+Unknown Speaker  12:51  
+eating New Zealand beef and lamb,
+
+Blake Ramage  12:54  
+yeah, yeah. But I don't see the how would I get to there? How to cook a perfect steak at the moment
+
+Speaker 3  13:02  
+under the Learn pages, yeah, yeah. So this is my problem. You can't search any of the learn right, okay, articles or anything,
+
+Unknown Speaker  13:12  
+but they're by date
+
+Speaker 3  13:14  
+and the search you actually like. So if you wanted to search any protein, rich, anything, it comes up with, every recipe that is tagged with high protein first, basically the entire website go all the way to the end. I think it's on page 17, you start to get,
+
+Speaker 2  13:35  
+and that's just We've played around with the search so much search logic, and it's really hard to get like a happy balance.
+
+Blake Ramage  13:48  
+Anyway, so should I move on to the next hypothesis? And then, yeah, these are just forming some testing ideas and testing thoughts as we go, just so we
+
+Speaker 4  13:57  
+understand Blake. What's the what? What's the next step from that?
+
+Blake Ramage  14:01  
+There's going to be some recommendations in terms of the nav and the experience on the site and stuff like that, I think. And I get that some will be quick ones, and some will be longer term and all that kind of stuff. But it's giving us a place to start in terms of our user journey. Second hypothesis the meal planner. Some users come to plan their week's meals in advance, wanting to browse and save multiple recipes in one session. So half of red meat eaters are meal planners. Meat loving family share cooking responsibilities. They shop at multiple outlets. Potentially, they might go to Woolworths, a big shop, or shop online, or pop down to the four square, or whatever. The current gap, content gap, from my point of view, is that I didn't know about the meal functionality until I logged in. And I was just like, I wonder what happens when you log in.
+
+Speaker 2  14:59  
+It's all half baked. So the problem with that is we went down a real heavy like personalization route, when about three or four years ago, and we pulled back on it, and basically all we did was stop. We had this, like, massive list. I don't know if you had to do it, but there was, like, just all these questions we asked,
+
+Unknown Speaker  15:33  
+preference centre, basically, yeah,
+
+Speaker 2  15:35  
+way too much. We actually didn't have the resource to to do anything with that data, like we had grand plans for it, yeah, but we kind of pulled back because it wasn't really, I don't know. I feel like, yeah, we changed the strategy, yeah, decided not to go down that road, but because we kind of pulled back on it and just asked flight to shut that off, all the comms around the meal planning function and the saves and things like
+
+Speaker 4  16:18  
+that, yeah, the original intention, sorry to interrupt you Katie, was to basically where they were going in a pathway in their head, which they hadn't really communicated, but they was that basically your experience of residency would be personalised to you, right? Okay, so when you came to the website, reflected right? All the things that we Yeah, you through that preference got you. I see Yeah,
+
+Speaker 2  16:40  
+and also, like, our EDMS could be really kind of targeted, yeah. And then we kind of thought, and then Kirsten started, and actually, the more curation we did, and this was John's like inside the whole way through, the more sort of, like editorial, or, like, curated. It was from our end that was actually what people were after as well, like almost being told what to cook, yeah, and so, so yeah, we just kind of shut that off. And along with that, all the, like, automated emails that went to new users.
+
+Speaker 3  17:23  
+Still there. There was a bunch of other ones that we got rid of,
+
+Speaker 2  17:28  
+yeah, but there was, like a, you know, three days later, if you hadn't done this, then it was a reminder and how, how the meal planner worked, like that. So anyway, I think, yeah, flight just got carried away, and I got carried away with them as well.
+
+Speaker 4  17:49  
+The thing about what Patty's talking about there, Blake, we're going for a tangent, obviously, from the line publishing background, specifically in food, is that our belief, which is borne out by experience, is that if you ask people what they want and give it to them, that's actually they haven't that you better to give them what they had no idea they wanted, or saying, you know, that's where that kind of leadership comes from. Because, you know, people just, I just want, you know, kind of quite prosaic thing, and then it ends up dumbing everything down, so you have to provide that leadership.
+
+Speaker 2  18:26  
+The thing with a meal planner, and because I do this a little bit like that's how I would use other sites, is we don't have all the different proteins. So I think that that's where the meal planner function falls short for us. I would
+
+Unknown Speaker  18:47  
+also say, from a nutritional standpoint, yes,
+
+Speaker 2  18:49  
+we don't want to promote eating beef and lame every single day, because
+
+Speaker 3  18:53  
+we have to follow the ministry, yeah, right, which is three to four times a week, yeah?
+
+Unknown Speaker  18:58  
+So unless it functioned more like a Pinterest board, yeah, I like it. It's almost Yeah,
+
+Blake Ramage  19:07  
+so because at the moment, you've got the meal planner, but it doesn't, does it work or not?
+
+Unknown Speaker  19:12  
+Really? I don't know, yeah,
+
+Blake Ramage  19:16  
+and then, but all I was getting at is because I probably wasn't so much going for personalization as I didn't know what logging in would do. Do you know what I mean like? So in an e commerce Store, you often see save favourite at the or favourites at the top little button, and you click on it, and then it asks you to log in. And you're like, Okay, I get what I would log in for. And then on, on again an e commerce Store, you'd see products, or in your case, recipes, with a little Save button, and then it pops up into your little favourites as a one or two, and you've got them all up there. You can see yeah, as you navigate, and then you click back to in,
+
+Speaker 2  19:54  
+yeah, we don't have a save recipe function. You do. It would go into your my recipes,
+
+Blake Ramage  19:58  
+yeah, that's right, yeah. But I didn't, yeah, I guess I'm just saying that. I didn't realise that until logged in. Yeah, yeah. And why would I log in? But no, that's an interesting insight about the meal planner that you know you can't do it Monday to Sunday.
+
+Speaker 3  20:15  
+Well, you can, but actually, from a nutritional standpoint, yeah, yeah.
+
+Speaker 2  20:22  
+It's a tricky one to know what to do with, because it's kind of a cool function, but it's actually not something we can stand behind. And it's worth noting that there was a time when we were going to bring in other proteins and we were gonna have recipes for everything. And, you know, New Zealand pork would have to pay to be on. So that was, that was around the same time,
+
+Unknown Speaker  20:53  
+right? Yeah, meal planner would make sense. Yeah, cool.
+
+Blake Ramage  20:59  
+So there's appetite for like this, you know, because you've already got it the same functionality, just showing it off a little bit earlier in the journey, because, at the moment, very buried in, but not the meal planner. So that's, that's interesting and good to know. But you, as you say, there might be like, a, yeah, you could Yeah. There might be ways to do it.
+
+Speaker 4  21:22  
+Interesting, as I mentioned before, is that now we actually, after creative Q, started doing SEO SEM, we're tracking those print save, share events, yeah, cool, you know. And surprisingly, a lot of people, huh, yeah,
+
+Blake Ramage  21:40  
+yeah, yeah. Loads of prints, fascinating, yeah. But I guess you kind of want the bit of paper to follow. And I'm quite like, I'm gonna
+
+Speaker 3  21:53  
+check how many people, because I still believe in large number of those prints are fat fingers on mobile.
+
+Speaker 4  21:59  
+I I will be my little sort of pet thing. Blake has spoken to Katie about this. I'm not sure I've mentioned to you kissing my bed is that I wonder whether or not having an audio function is a good idea so people can actually listen to the method, yeah, rather than trying to look at a screen. Yeah, they're cooking. Quite nice, you know, yeah. And just had someone read out, yeah, you know, backwards and forwards
+
+Unknown Speaker  22:25  
+have to be Nigella Lawson's voice. We've got budget
+
+Speaker 5  22:31  
+for her. Ai Nigella, yeah, good English accent, yeah.
+
+Unknown Speaker  22:42  
+I get yesterday,
+
+Blake Ramage  22:50  
+no worries. So next theory is around light consumption families, they might visit when they do buy red meat, but they're less confident, and typically cook the same things on rotation. So to my point earlier, I'm not a great cook. I'm always looking for the quickest, easiest recipes I can find, whereas my wife, Kelsey, enjoys coming, and
+
+Speaker 4  23:22  
+she'll find complicated ones. Well, you come to my house.
+
+Blake Ramage  23:27  
+Yeah, often John's making lamb. And so it's like, almost, because at the moment, it's kind of more one size fits all, unless I've missed something. So it's like, how do I as a light consumption family come to the website and see there's some, there's some simple things to get me going. Do you? Do you have a sense of which recipes are most popular with? Call them infrequent visitors, or people that maybe one time visits, or that kind of thing? No.
+
+Speaker 2  24:04  
+It out in GA four, but not like, based on, I guess, guess we could look at like, not returning visitors, but that one,
+
+Speaker 3  24:20  
+yeah, well, because the trip recipe gets quite a lot of return visitors,
+
+Speaker 2  24:26  
+I guess it would just be like intuition about things like spag bowl, yeah, and how to cook a
+
+Unknown Speaker  24:35  
+perfect steak, yeah.
+
+Speaker 2  24:37  
+And those how tos, I think if they're searching, yeah, I think you're more likely, I don't know, just a theory. Would they be more likely to search Google and come in through search, as opposed to, like, landing on the home page and
+
+Speaker 3  24:57  
+which point, notably, things like the extra easy lasagna and like, a quick stir fry and things like that, yeah?
+
+Speaker 2  25:06  
+That would be my, what I would think, and they're less so they're more likely to come in, into those pages, yeah? Or straight to help, yeah? Steak, yeah, yeah, yeah. I would say,
+
+Blake Ramage  25:22  
+okay, and then if they come back, just thinking about their pathway for the next step on that journey of, do you know me so, yeah, just thinking about, like, less confident Cook, and what do we do for them? Is there, is there a like, it's because I may not have used the site. And, you know, is there anything in relation to difficulty? No, okay. Is there appetite for that, or so to speak,
+
+Speaker 2  25:57  
+yeah, absolutely. The tricky thing is, with the site is that we're the ones uploading the recipes, and so we're deciding the category tags or like how to and so what I like, I know what I think is a simple recipe, but for someone else, it probably isn't. Yeah, it's quite subjective. It is quite subjective. And it's, you know, like, it's, it's humans, it's us entering the recipes. Yeah, so we, actually, I think we do have an easy tag, or maybe we just
+
+Unknown Speaker  26:32  
+changed it easy, quick. No, we've got an easy tag,
+
+Speaker 2  26:37  
+but it's, we don't use it very much, because it's like, how do we know what gets used all the time? Okay, well, maybe we use it too much, but it's yeah, it's like, easy. Is it quick and easy? Yeah? Or is it because those kind of go together quite often? Yeah? But it might be quick, but it might not be easy, because someone might think a steak is hard to cook,
+
+Blake Ramage  26:57  
+yeah, yeah,
+
+Unknown Speaker  26:59  
+so be scared of cooking lamb chops for the first time. Yeah.
+
+Blake Ramage  27:03  
+But my way of judging easy or hard, and not as subjective as John said, is how many ingredients. It's a long list of things. And first challenge is, where are they in this kitchen? Yeah. Do you know me? Whereas this is like five, I'm like or six, I can work with that
+
+Speaker 3  27:20  
+five ingredient thing, yeah?
+
+Speaker 2  27:23  
+And also it's how many pots you're gonna have to use, because how many things you have to have one time,
+
+Blake Ramage  27:31  
+yeah? But I think Yeah. So you've got
+
+Speaker 2  27:36  
+kind of make a stable of easy recipes that we kind of try, and those are the ones. And then we
+
+Unknown Speaker  27:41  
+seriously have a look at the category tag.
+
+Unknown Speaker  27:47  
+Yeah, we've said discover
+
+Speaker 4  27:50  
+easy and this, but this is the on the dev it's quick and
+
+Speaker 3  27:53  
+easy. No, that's quick and easy. There's also another one.
+
+Speaker 4  27:58  
+That's how I got there a few. I just hear things
+
+Speaker 3  28:02  
+scroll scroll up in the rest first, and just down a little click on that one, scroll down.
+
+Speaker 2  28:18  
+Like probably got something about
+
+Blake Ramage  28:24  
+it that's coming up.
+
+Speaker 4  28:25  
+Yeah, so we call it quick and easy on the nav, but it's just easy. But
+
+Blake Ramage  28:35  
+maybe there's ways we can just highlight that a bit more. I think I find, I find it quite overwhelming enough. Like, when I go to recipes, I'm like, Yeah, because, because I
+
+Unknown Speaker  28:45  
+live in this website, and I find it
+
+Blake Ramage  28:47  
+over Yeah, because it's almost like, I think as well, part of my, I mean, I'm bringing a lot of myself to this, you know, as you always
+
+Speaker 2  28:53  
+do, but that's okay. We're on the inside too much, so yeah, yeah.
+
+Blake Ramage  28:57  
+But I often, like, I might have had a stressful day and dealt with cognitive overwhelm all day. Yeah? But so then, like, I want what happens when I'm cooking to be as straightforward as possible, because then it helps me relax. And so if I'm, like, overly stimulated of Blake, you know,
+
+Speaker 3  29:14  
+I think there's an issue with decision, decision, yeah, yeah, where people look at it and go, Well, fuck, I don't know,
+
+Blake Ramage  29:21  
+looking for blade steak, yeah, yeah. And
+
+Unknown Speaker  29:25  
+there's no way of addressing that.
+
+Blake Ramage  29:28  
+So we, I guess, Blake. The nice thing is, we're all kind of clear that there's a problem, and so now we did, and that's part of what I'm going to be helping with, is thinking about the solution to that problem and coming up with some ideas
+
+Speaker 3  29:39  
+around, yeah. I do think that there's quite a bit of friction,
+
+Unknown Speaker  29:42  
+yeah. So many clicks. Yeah,
+
+Speaker 4  29:47  
+cool. Don't want to go back to the solution, but is it some kind of decision tree, kind of mechanic, I mean, guide people to our location? Well, I think interrogated user, or is that going to create too much friction?
+
+Blake Ramage  29:58  
+Yeah, I think it's potential. I've got some ideas, but I think I need to, like, yeah, and I think I need to, like, create a little prototype for you guys to click through and try different ideas as well. So it's not like, what I like about a prototype is, you can go, No, that doesn't feel right, and click around and then, okay, that's version one. That's version two. What do we like about like concepts, you know what I mean. And then you kind of get to a point where, oh, yeah, no, this. This makes perfect sense. I think probably you would try to solve this problem, correct me, if I'm wrong. But with the personalization stuff, it was a, it was a, it was an attempt to solve this problem in a particular way, which is personalization, with your preference centre and stuff like that. But there's potentially other ways to solve, you know, the same, because if you even think about other, I could, maybe I'll send some through. There's some websites that have, like Apple, for example. You know, it has so much, so much information and products on it, but it's quite restful to use. Yeah, you know, it doesn't feel overwhelming, even though there's so much there. And so it's just like thinking of restful ways of of enabling navigation and
+
+Speaker 2  31:04  
+by decision tree. And I think Apple is similar, it'll ask a question, like, be like, I have a cut of meat. I don't have a cut of meat. So you click through that. Is that what you mean by decision tree? Like, and ask questions, and you think
+
+Blake Ramage  31:20  
+for them, yeah, yeah,
+
+Speaker 3  31:23  
+chops, steaks, you know, filter you through.
+
+Unknown Speaker  31:28  
+Yeah, that kind of works if you've got a cut your
+
+Blake Ramage  31:32  
+but it still works before, do you want quite a nice idea, actually, John, that's not what I'd come with.
+
+Speaker 5  31:36  
+But yeah, well, there is that. But also they might just be looking, they might be inspiration. Like, yeah, we don't know. We haven't decided whether it's before, yeah, yeah.
+
+Speaker 2  31:47  
+I have a cut. I'm looking for inspiration, yeah. And then click it. There's like, two different Yeah, the
+
+Speaker 4  31:54  
+journey changes depending on how they answer those questions. Yeah. That would work really well on mobile too,
+
+Speaker 3  32:01  
+which is something we definitely need to consider, yeah, because when I started this website was very desktop
+
+Unknown Speaker  32:07  
+focused, yeah, it was, yeah. We have
+
+Blake Ramage  32:10  
+slowly been getting there, yeah. For another client of ours, I introduced this idea of, I called it a journey bar, which is the same thing. So it's set separately to the nav down the bottom. Like you know how you it's not like a chat thing. It wasn't like that, but it's similar ideal or icon with a question mark, and you can open it, and then it asks you questions, and it's got conditional and then it lands you on the right place. So yes, similar kind of ideas worth pondering. So maybe think about that linking in with
+
+Speaker 2  32:42  
+chat GPT. I guess you can always have, like, a search function just top everyone knows they can search the whole site. Yeah? Via that, you don't have to have the
+
+Speaker 4  32:55  
+I just have this perfect state search, yeah, and that worked perfectly well, yeah, except there's multiple versions of how to anyway, which is
+
+Unknown Speaker  33:11  
+the one's a recipe and one's a right,
+
+Speaker 3  33:14  
+and they're all linked across so many different parts of the website that you can't just remove
+
+Speaker 2  33:19  
+one, yeah? Anyway, sorry, separate number
+
+Unknown Speaker  33:24  
+four, okay.
+
+Blake Ramage  33:26  
+Hypothesis number four, which you just referenced before, the special occasion planner, lamb in particular, its position is for when you want something special. Users may arrive looking for impressive, recipes for entertaining lamb positioning. It brings people together. It's something special. Lamb's consumption and this. These are everything I say I'm checking so it's not me stating lamb consumption is lower, more occasional. It's different mindset than everyday beef. At the moment, lamb and beef are treated in a very similar way in the navigation. So one of the questions is around how we do you think that's true, or do you think they're treated the same, or you think they're treated differently?
+
+Speaker 2  34:15  
+Yeah, I'd say the number of lamb leg recipes is different. Yeah, we've got lots more listicles that are more occasional, yeah, it's kind of like,
+
+Speaker 3  34:24  
+No, that wouldn't be true now, while we, we used to, but,
+
+Speaker 2  34:30  
+but whenever we, whenever there is, like, Easter or whatever it's, it's land that we promote, Yeah, and like, lead people to those pages so, so yeah on site, though, yeah, yeah. I'm weary of going too much down that route because we still want a weekly chop.
+
+Blake Ramage  34:51  
+Peters, 100% No, no, I'm not Yeah, no, but yeah, it is one, yeah. Like, in terms of entry points, you know, what to cook for a birthday, what to cook for a big dinner party? You know that kind of stuff? Is that in play or is that
+
+Speaker 2  35:09  
+category tags? Yeah, location, right.
+
+Unknown Speaker  35:13  
+Special occasion is quite skinny, though,
+
+Blake Ramage  35:19  
+dinner party, yeah?
+
+Speaker 3  35:22  
+That's our definition, but people still come to it throughout the year. Yeah,
+
+Unknown Speaker  35:38  
+we've got loads of Easter content.
+
+Blake Ramage  35:40  
+So from your from the search data on in GA is, do you notice that there's any particular like seasonal content that performs really well, or event based content? Do you see spikes around Easter and Christmas? So there is
+
+Speaker 3  35:58  
+the Lamb cooking temperatures page. Yeah, right. That starts on the 23rd of December, finishes at the end of December and around East Side. Thank you. Yes. So that page in particular gets a very large hit. With those two round about the beginning of winter, we then start to find people, obviously looking for slow cooking, yeah, sure. And then round something salads and sides. So there is a very seasonal Yeah, yeah.
+
+Speaker 2  36:36  
+Also every in terms of, like, cycle of traffic, Sundays out Blake day, because that's when people are looking for recipes. So, yeah, the week kind of goes like that every week. Yeah, yeah. Interesting.
+
+Unknown Speaker  36:53  
+This is from the EDM Sundays, just from search, yeah.
+
+Blake Ramage  36:58  
+And this is super interesting because it's like, as we were saying before, there's different pathways. You know what I mean? And I'm I'm referencing primarily my experience of just using the site, coming via the homepage, whereas you've got lots of people can come in from lots of different places, different angles, yeah.
+
+Unknown Speaker  37:17  
+All different angles. 25th of December, yeah.
+
+Speaker 1  37:28  
+Yeah, I'll google that too. Yeah, that was me. Actually, I was on that internal temperature.
+
+Blake Ramage  37:37  
+Do a nice job. You know, don't want to take a risk.
+
+Speaker 2  37:39  
+Yeah, absolutely. I mean, yeah, it's an investment, a piece of meat, like a big piece of meat, really.
+
+Speaker 4  37:46  
+So yeah, number one on Christmas Day, how to cook the perfect roast lamb and fat roast potatoes pretty well too. By the way,
+
+Unknown Speaker  38:00  
+we can't get that recipe off this time.
+
+Blake Ramage  38:04  
+Is there? Like, again, I know this is homepage eccentric, but is there? Do you are you able to change out content in terms of, like, I imagine you can change out the feature I'm just thinking, like, say it is leading into Christmas on the homepage having
+
+Speaker 3  38:21  
+the what's for dinner section gets changed, just
+
+Speaker 2  38:24  
+not that top. That's true. We do change. We do change
+
+Speaker 3  38:30  
+the featured recipes every time there's a new recipe that goes out, yeah, and so the last two should be sheet pan kebabs and what else did we cook the other week? Cheeky cheeseburger bowl for older Sims. So those were from last Friday, and the what's for dinner gets updated at the beginning of every week, because that's what's going to be in the EDM. And then the trending recipes often gets forgotten about, and I go through stages of updating that. Yeah. And then our featured author, we just kind of pick someone who we love in at the moment, and then they main image
+
+Speaker 2  39:12  
+doesn't change that often, because it's hard to find an image that
+
+Blake Ramage  39:15  
+works for it, for the text, yeah, I get that. Yeah.
+
+Speaker 2  39:20  
+We do try and keep it seasonal,
+
+Blake Ramage  39:23  
+but what I'm hearing is seasonal is important, so we should be thinking about that
+
+Unknown Speaker  39:29  
+in terms of, think about your family and how you eat you're
+
+Speaker 2  39:31  
+running seasonally, and the content that we're promoting. We're not promoting corn in the middle of winter and things like that. Our nutrition team, yeah, across kind of ingredients as seasonality to would would
+
+Blake Ramage  39:47  
+I see if I came to the website in winter? Like, would I see soups? Yeah, right, yeah, so that that would be reflected there? Yeah? Yes. Gravy, beef. Nice, great. Your favourite.
+
+Speaker 2  40:05  
+But so much real estate at the top of the site, you have to scroll down.
+
+Blake Ramage  40:10  
+I get that. Yeah, yeah. So it's not immediately obvious, yeah, yeah, just something to think about in the in the mix of it all. Okay, next hypothesis, the cut confused shopper. They don't always know what cut to buy for what dish or what to do with an unfamiliar cut that they got on special.
+
+Unknown Speaker  40:32  
+Oh, they don't know what on earth sizzle.
+
+Blake Ramage  40:36  
+Stake it. Meat loving families buy a mix of prime and maybe cheaper some. Well, that one's a bit expensive, but I'll get it for Wednesday, but or get some cheaper stuff the rest of the week. Obviously, different cuts require different cooking methods. Supermarket specials may lead people into unfamiliar cuts. Yeah, try that, because that's really cheap this week. So questions as, is there, like a cuts guide, or some sort of understanding education around? I mean, there is education pieces, but how to
+
+Speaker 2  41:10  
+and it's cause, if you go into the NAB, it's ingredients, which I think is ingredients, the wrong thing, but anyway, it's and there's all the different cuts in there,
+
+Speaker 3  41:23  
+and it's not all of them, because Woolworths has now started renaming stuff, yeah, based on what it is in the Australian market. And for example, you go in and you've got minute steaks, snitch so and sizzle steak, and all three items look exactly the same. Yeah, right. And as someone who's fairly knowledgeable about food, I look at them and go, what's the bloody difference? Yeah. So I've got Julia on it, hounding Woolworths to confirm what did it because otherwise we can't, can't help them promote this cut of beef if we don't know.
+
+Blake Ramage  42:02  
+So interesting, yeah? Because, like, there's a depth of knowledge there under learn ingredients. But I wouldn't, I wouldn't think to, I wouldn't think there would be cuts of meat. Yeah, I would think that's, I think of just ingredients, yeah, salt and herbs. And, you know what I mean. So that's exactly what so part of it's like just re, you know, organising ourselves and a way to reflect some of this wonderful information that we've got.
+
+Speaker 3  42:29  
+I also want that section, like, made available straight,
+
+Blake Ramage  42:34  
+yeah, agree, yeah. Well, they Yeah.
+
+Speaker 3  42:39  
+Authority on beef and lamb, if your best information about beef and lamb is tucked way, way, way, way, way under all of the everything else
+
+Speaker 2  42:51  
+I've already done all those pages as well, but they're in Word docs,
+
+Speaker 5  42:59  
+and It's basically, I mean, I'm scrolling down this beef, beef, beef, beef, beef, beef, isn't it?
+
+Speaker 3  43:05  
+Oh, that's because they would have just, that's how they've been loaded. Yeah. But my problem is, my other issue, takes a long time to get to anything with slim Yeah. And if you don't, cannot be bothered scrolling. You cannot search,
+
+Blake Ramage  43:20  
+yeah, right straight away, yeah, yeah, before lamb, before them, yeah.
+
+Speaker 3  43:25  
+And so it requires the who, whomever is using it to actually spend time, yeah, scrolling through. And if you're on mobile, that is a big, long list, yeah.
+
+Blake Ramage  43:38  
+Okay, so that's something to be thinking about as well. It's good photography. That section, the
+
+Speaker 2  43:46  
+raw meat, meat mag, many years ago, I remember
+
+Unknown Speaker  43:53  
+the glory days Chelsea winter,
+
+Blake Ramage  43:58  
+I quite look the quite like the where it is on the cow, when you're in the kind of Blake
+
+Unknown Speaker  44:07  
+from the butcher's handbook, well, it's
+
+Blake Ramage  44:11  
+just educational Blake. Okay, that makes sense. You know what? I mean.
+
+Speaker 2  44:15  
+It's funny, because I think it's good having someone else's opinion, because I wanted to get rid of them, but just because I've seen them so many times, I think I'm like, Oh yeah, ugly. But it does actually. It does actually,
+
+Speaker 3  44:29  
+especially when the description is, this is a hard working muscle, and then you see where it is on the animal, you go, oh yeah, that makes sense.
+
+Blake Ramage  44:36  
+Yeah, yeah, yeah, yeah. Yeah. So, I mean, we've a lot of this links back to the navigation. So I've got hypothesis six, the navigation reflects content rather than user goals. Yeah, the current menu is organised by content, taxonomy, beef, lamb, cuisine, diet. You do have some user goals shown for sure, but I think it's just like an overwhelm situation, as we've already discussed. That means that you're not instantly able to have some sort of resonance with what you're actually wanting to achieve. The other problem, and I already said this in an email, is that I feel like I don't love that. It's just like but a lot of the menus just search results. Does that make sense? You click a link and it's just a pre filtered pages?
+
+Speaker 2  45:31  
+Yeah, we're working on that. Yeah, it's not ideal for SEO either. Yeah?
+
+Blake Ramage  45:36  
+Okay, cool. Yes. Project Yeah, okay, yeah. And I know lots of it are, and we're like, I'm not, I realise that I'm prodding and poking on this, but that's part of this journey, right?
+
+Speaker 2  45:50  
+Yeah, absolutely. And part of it is not wanting to, like, get too far down the track of making those category landing pages, like, perfect, and then us changing the whole way, yeah, the function of it, yeah. So I'm holding back a little bit, but just to see where this goes, yeah.
+
+Blake Ramage  46:12  
+Okay, yeah. Cool, nice, yeah. So again, as we've said, different segments have different goals, and so how do we surface things in a way that makes it really easy for them to see? How was the current navigation? How did you how did you end up there? Like is, how was it decided in terms of what you'd have and what would you change if you could start fresh?
+
+Speaker 2  46:38  
+I wasn't here when the site was built. John, were you involved with kit and Julia when they were no, I think it would have just been okay. Truly. What I think happened was that, how many years ago was it five? Five or six? Yeah, if I know, my gut feeling is that there were lots of ideas of what could be cool, yeah, and cool functions in the website. And it was just like, Yeah, that's cool. Let's add a timer. Let's add this. Let's add that. You know, throw everything at it without there being a real overarching, kind of strategic view. The old website was so clunky and so awful that this was state of the art, but I just don't think that there was a real understanding of, like user journeys and users going into it, I think there might have been some hypothesis. But also I find the flight team that's kind of where they they're not as strong in that kind of strategic sense. And also they're quite young, so they would have all been flatting. And I think that there's a little bit of just answering the question, what's for dinner? Yeah, that's all they kind of wanted to do, as opposed to kind of making that experience
+
+Speaker 3  48:16  
+as simple as possible. This is all just, we don't actually know.
+
+Speaker 2  48:20  
+Yeah. Also, like, they did pitch the what's for dinner app, and it was essentially just a search function, yeah? So I feel like that, and the fact that we have always had hundreds and hundreds of recipes,
+
+Unknown Speaker  48:33  
+yeah, there's nearly 1200
+
+Speaker 2  48:35  
+on it was very like, I think, technically difficult to figure out
+
+Speaker 3  48:41  
+what to do, yeah. And then when I started, I found out from Lisa that when they moved websites, they just gave, like, a bunch of recipes to you and a bunch to here and a bunch here, and various people uploaded them to varying degrees of quality, yeah, so like you were searching beef and, like a whole bunch of lamb legs were coming up, yeah, lamb and a whole bunch of beef months. So there was quite a lot of stuff for us to sort out. First, yeah, and then we've played around a bit with the search logic. But from a nav perspective, in an ideal search, I would have beef and lamb, and then the cuts, yeah, and then you'd have a handful of categories that you're considering as inspiration at the moment. So it's barbecue season. So it had barbecue season salads and quick and easy, because everyone's going back to school, and then maybe next month, change out those three that sit in the nav to something that's more relevant, like East is coming or something, yeah. Just rotate it, keeping it fresh with the inspo, but the cuts, yeah, is that so people were searching, yeah, yeah. That
+
+Blake Ramage  50:02  
+was one of my questions. Was like, what are you hoping for out of my engagement as well? Like, I've had some thoughts and approaches and stuff, but I'm wanting to make sure that I give you what you want as well. So thinking about the home page, thinking about the nav and then, like, I'll have a bit of a deeper dive into the different ways people come in, not just the homepage and stuff like that, and look at how we address that. Is that what you're that's your expectation for my engagement?
+
+Speaker 2  50:30  
+Yeah, just want it to be a bit more intentional, rather than here's everything, like you said at the moment, yeah, versus actually thinking about what people are looking for. So, yeah, yeah, kind of remove that element of decision fatigue or kind of overwhelm, yeah, when you get on the site,
+
+Unknown Speaker  51:01  
+yeah, I do think there's a bit of friction. Definitely.
+
+Speaker 5  51:04  
+Have you got any recipe sites globally that you think are awesome? What would be like a benchmark?
+
+Speaker 3  51:12  
+One I use all the time is actually delicious mag in Australia.
+
+Blake Ramage  51:16  
+They get huge traffic too. I've seen, yeah,
+
+Unknown Speaker  51:20  
+I quite like simple home eat it. That's not bad. But I do
+
+Speaker 2  51:25  
+find I have to, like, go through. I think I Yes, where did I cook all my recipes from last week?
+
+Speaker 3  51:33  
+Delish. Yeah, delicious. Mag in Australia. I use a lot dish
+
+Speaker 4  51:42  
+my old magazine, amazing. I started it. Yeah, cool. I like awesome, John.
+
+Speaker 2  51:49  
+I like dish, I think, and sometimes in it for the way it's laid out
+
+Speaker 3  51:54  
+recipes and eats. We all know that. We all ended up on that site at some point.
+
+Speaker 2  51:59  
+But not to navigate. I just, I just get there via search so I would never it's too cluttered. I quite like delish.
+
+Speaker 3  52:08  
+Marion's kitchen is another good one,
+
+Unknown Speaker  52:11  
+but she does Jamie Oliver. I like Jamie Oliver.
+
+Speaker 3  52:14  
+I don't like Jamie Oliver on mobile, don't? You know, it's quite clunky to use.
+
+Speaker 2  52:19  
+I like the clip swipe through to ingredients and the recipe method, I quite like that. I think it's I like it.
+
+Blake Ramage  52:31  
+I wonder if everyone like is a little bit of homework for us all. Spend some time looking at other sites and send me you know, each person's favourites.
+
+Speaker 2  52:43  
+Yeah, whoa. Shall we make it that we have to do it on mobile? Yeah, yeah, yeah. Because, actually,
+
+Speaker 3  52:51  
+because the difference between the two is, I just
+
+Speaker 2  52:55  
+have a question, though, when I'm this person, I'm on mobile, but when I'm this person, I'm on desktop. So like,
+
+Speaker 3  53:07  
+what when I'm now planning on my mobile? Yeah, okay, but I
+
+Speaker 2  53:10  
+don't I, like, would prefer to have all the tabs open,
+
+Speaker 3  53:15  
+yeah, but you have like, 900 tabs open, yeah, I know,
+
+Speaker 2  53:18  
+but you can't do that on a mobile as easily you like to pin and save it for for later, unless you're doing it on Instagram. But that's not what we're here for. My Google Sheet. You've seen my Google Sheet, yeah, but not everyone has a Google Sheet. Google sheet
+
+Unknown Speaker  53:36  
+from meal planning for about 20 years. But yeah, you're mine. Is Mine is next level,
+
+Speaker 2  53:45  
+whereas I'll just, yeah, have the tabs open in my browser, because it's a much better experience. Yeah? So I feel like we yeah, we should take that into consideration. But more and more,
+
+Speaker 3  53:58  
+it's I don't 80% I wouldn't, I wouldn't want to put a lot of focus of this on the meal planning function.
+
+Speaker 2  54:05  
+Yeah, no, it's not necessarily the function, but it's me on a Sunday going, I've just bought all these cuts. What am I going to cook with them? Or I've remembered I've got blade steak. I'm going to do some sort of slow cooker thing. What am I going to do with it? But yeah, then maybe I'm not the meal planner, but that is the purpose of going. I want to plan, but the meals for my week, so I'm sitting down with my laptop. Yeah?
+
+Blake Ramage  54:30  
+Well, I think the answer is, it has to be good on both, right? So, yeah, yeah, but there might be a different way of using it on desktop to mobile, as you say, Yeah,
+
+Unknown Speaker  54:39  
+cool. Okay, that's good homework.
+
+Blake Ramage  54:41  
+Yeah, cool, sweet. Anything else that anyone wants to ask or add at this juncture,
+
+Speaker 2  54:47  
+I found this, like, quite interesting, that, like, there are two key groups, no, not even necessarily, like, there are different sort of, not quite opposites, but kind of your border cut already. Don't have a cut. Confident Cook, unconfident Cook, like special occasion, have lots of time to put into it, trying to find and they totally go, like, different, yeah. And I think that's what the like difficulty is with the website, because we're trying to solve all of the things for all of the people.
+
+Speaker 5  55:31  
+You could, we could curate the content in that structure. That's okay, yeah, all the content is relevant to what? Yeah, with your
+
+Blake Ramage  55:44  
+conflict, whatever. Yeah, that.
+
+Speaker 4  55:49  
+Sorry, it's a personalization, but it's at a macro level, yeah.
+
+Blake Ramage  55:53  
+And you could to start with, have it opt in as like, use our wizard or something. And there's three questions, answer, three questions in our wizard to get your honestly.
+
+Speaker 2  56:00  
+Do you know a project that we nearly fell into because kit thought it was cool, like maybe it might have been three years ago was having like an AI chat bot, essentially, but like a person on the website that popped up that you could interact With, and they would help you find your what
+
+Speaker 3  56:22  
+Ryan thinks we should do, but link it into chat GPT. So when someone goes to chat GPT and goes, How do I go for steak? Ching, ching, and it's an API that links in with recipes, yeah.
+
+Speaker 2  56:34  
+I mean, yeah, there's loads like we could definitely go down that road. But just the fact that there would be, like, your own meal plan, a person or a nutritionist that you could speak to anyway. This is the world of all these great ideas, but no strategic Yeah.
+
+Blake Ramage  56:53  
+But when, when you look at that list, though, like, although it is, you know, as you say, diametrically opposed groups, there's like, you've written down six things, you know. So it's not huge in terms of the number, like, That list could be a lot longer, but your nav has got million things in it. So it's like, in terms of, if we're really thinking about those six things, there's ways that we can think about how we structure the site around those Yeah,
+
+Speaker 2  57:26  
+and then it's like, yeah, some people might just want to go to learn. I'd say that those are less but that's the kind of cut information and nutrition information that we've got on there, tips and tricks, and those are things that I don't want us to forget, because that's where we add that trust.
+
+Blake Ramage  57:54  
+Cooking method like, because I love using a barbecue, so I would always be looking for
+
+Unknown Speaker  57:59  
+barbecue that's category. Yeah, we organise it by that
+
+Blake Ramage  58:07  
+sweet, okay, so what's the next? Probably, I need to go away and do some further work and start to come up with some like, basically, some visuals to show you as to how this could be restructured and make your little prototype, probably a couple of prototypes to give different options on it.
+
+Speaker 4  58:29  
+Is there a degree of difficulty challenge here, in terms of implementation, that we have to factor in too? I mean, there are the limitations around that. It's not really a blank sheet of paper, is it really?
+
+Speaker 2  58:41  
+I just don't even know what the technical requirements would be, but I guess it's got, in terms of tech stack, it seems like sanity is pretty kind of malleable that we could build 100% something if we needed to, and the fact that we do have, like that massive database behind it of recipes and learn content, it feels like it feels like anything's possible, but at the same time, like I don't want to build a
+
+Blake Ramage  59:27  
+new website. No, I get it, but you don't need to. We just need to kind of shape, yeah, shape it, yeah, yeah.
+
+Speaker 5  59:35  
+It's structured. There is going to be a refresh on the design too.
+
+Speaker 2  59:40  
+Well, Oh, you mean in terms of branding, yeah, whether it all happens at the same time, I mean, that would be miraculous, but yeah, we are trying to bring recipes.co.nz more, more within the same kind of world of beef and lamb, and kind of align them a bit closer. We don't know what that looks like exactly, but it will be some sort of working on beef and lamb first, and then recipes
+
+Speaker 3  1:00:10  
+under that. So does mean that we'll miss the chicken and salmon searches on a monthly basis, but I think we'll be okay with that.
+
+Speaker 2  1:00:21  
+So yeah. I mean, yeah. How long is a piece of string really? That's a big project. That's one of those things that's easy to kick down the road.
+
+Speaker 4  1:00:32  
+It's worth thinking in the context of this, though, is that maybe we've touched on that brief and maybe we've talked about this before, but there was a probably fair to say kit's kind of vision for recipes, for it to be independent from beef and lamb. He felt that there was an opportunity. And I'm not saying he was wrong, but it was right for us to actually create something that was could be commercialised, yeah, as a way of supporting funding for the organisation. And the best way to do that was to sort of make it sort of more agnostic, then the counter point of view, which is one that I think we sort of collectively believe in, is actually foundation for this organisation, is to be advocates for beef, and we need to actually stand for that unashamedly About the best place to experience beef and lamb, and that's kind of influenced the kind of conversation around brand gotcha, so that the best, whatever the words that Kirsten used, but basically How to have awesome beef and lamb? Yeah, that's
+
+Speaker 5  1:01:42  
+great. It flexible and designed to save you money.
+
+Blake Ramage  1:01:49  
+Yeah, yeah, sounds good. I'll do some work. Sanity is a very malleable CMS So, but, I might do a simple, like, staging kind of thing of like, here's a simple way, and here's like, future, you know, yeah, bells and whistles, and do a few different prototypes for
+
+Speaker 2  1:02:10  
+you that would be really good. Yeah, yeah. I'm just, yeah. I feel like we, we, we need to invest in the in the website, and we been chipping away and doing little things, but I'm keen to do this properly.
+
+Speaker 4  1:02:25  
+Yeah, you've got head access to some of the stuff that the guys have been doing with SEO, haven't you?
+
+Blake Ramage  1:02:33  
+Yeah, I think you sent me some, yeah, so I'll go into that a bit more if
+
+Unknown Speaker  1:02:37  
+you need any more that stuff. Then just holler. Yeah.
+
+Blake Ramage  1:02:41  
+Cool, sweet. Thank you. Thank
+
+Unknown Speaker  1:02:42  
+you. Yeah, no worries.
+
+Unknown Speaker  1:02:46  
+Blake was reminding me that we came here for a meeting once we were in the office, everybody else was having to us.
+
+Speaker 1  1:02:58  
+Quite a few, yeah, I think, yeah, just I assume Blake that you weren't up here. Yeah, it was, is everything all right? Because you're from Bay, aren't you? Yeah?
+
+Blake Ramage  1:03:10  
+Well, for me personally, it's all right, but yeah, it's crazy. Old Time
+
+Speaker 5  1:03:16  
+The farm was unapegoated. Blake owns an avocado class. Oh, many strengths to it.
+
+Blake Ramage  1:03:22  
+Wow, yeah, no, we didn't have any slip. It kind of seemed to go quite coastal, yeah, it was, yeah, whereas we're kind of on the way out, the farmers on the con eyes, so right on the bottom. So it really that affected. And everything else was
+
+Speaker 2  1:03:39  
+we were there so on, oh, really, Tuesday and Wednesday, we did a shoot with it was a summer campaign shoot. And, yeah, we just ended up packing in and coming home, and we went over the car, my eyes, and it was fine. It was, you know, not my worst experience. Then, yeah, we definitely, I'm glad we took State Highway One, yeah, as opposed to two, because, yeah, closing things off.
+
+Speaker 5  1:04:09  
+Anyway, we should talk about Blake's brother's got an online avocado sort of e commerce Store. Okay, you should talk picture collab with you guys around,
+
+Blake Ramage  1:04:21  
+because he's I'm kind of pushing me go more recipe orientated value,
+
+Unknown Speaker  1:04:27  
+simply product. Yeah, we'll come up with stuff. Yeah, cool, easy.
+
+Speaker 1  1:04:30  
+Okay, absolutely, yeah, love it, but we start charging, but not at this point. So get in.
+
+Blake Ramage  1:04:36  
+Okay, cool, wicked, that's awesome. Yeah, it sounds great. Yeah, we
+
+Speaker 2  1:04:40  
+like our reels and video content, yeah?
+
+Speaker 4  1:04:44  
+Because the other option around that would be basically having relevant beef and lamb recipes on your
+
+Blake Ramage  1:04:53  
+part of the collab. Yeah, yeah, yeah, awesome, cool, definitely. What's that called? Grower outlet.co, NZ. It's an old, like, I did it during covid, just as a little project and accidentally launched a business for him. And but then I haven't, kind of touched it since I'm he's just asked me to think about it again, because it's old now. It's, you know, five, six years ago now. So it's not and it's not really, yeah, it needs a like, everything,
+
+Unknown Speaker  1:05:21  
+social presence, yeah,
+
+Blake Ramage  1:05:23  
+yeah, they do. There we go, yeah, we can work with that. Yeah. Avocados fit well to the nutrition 100% Okay, sweet Well, yeah, do that as a secondary thing. Yeah. Thank you very much.
+
+Unknown Speaker  1:05:46  
+And it's
+
+Blake Ramage  1:05:52  
+just a great, convenient Blake.
+
+Speaker 1  1:06:10  
+It reminds me of Blinky Bill. I know it's not. It will come.
+
+Speaker 6  1:06:22  
+Some of
+
+Speaker 4  1:06:38  
+the stuff on digital audio as well. Oh yes, literally, just to get an idea of cost and stuff and options,
+
+Speaker 2  1:06:47  
+I had a chat with untidy yesterday, and they didn't want to include Matilda's Lucas Johnson. Look after that. That's a big audience for us, really. We'll see. I like they want to do a 12 week campaign, so it actually
+
+Speaker 5  1:07:11  
+sounds like pretty their numbers. Yeah, well, I'm waiting for her to send it. Yeah.
+
+Unknown Speaker  1:07:42  
+Reconstruction, reckon
+
+Blake Ramage  1:07:47  
+quite easy. Yeah, I think so too. I still think that's a good plan. I haven't taken any steps yet because I was wanting to get wanting to make sure that you kind of work with everyone and but I have gotten there now. So yeah, because I don't have anything tomorrow, you know what I mean to take on. So that's part of it. But then you need the capability in order to take Yeah,
+
+Blake Ramage  1:08:35  
+I think I'll swap out a t shirt, and then just probably gonna pay like 100 bucks or something crazy for
+
+Speaker 7  1:08:42  
+Mike's cancelling. Invited
+
+Blake Ramage  1:08:48  
+me to that too.
+
+Speaker 4  1:08:52  
+Is she says, just their lifestyle, if they don't,
+
+Blake Ramage  1:08:58  
+yeah, couldn't couldn't agree more, mate, I feel the same. I.
+

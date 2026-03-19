@@ -1,0 +1,524 @@
+@import "tailwindcss";
+
+/* ============================================
+   Beef & Lamb NZ — Design System (Reskin)
+   Editorial food magazine aesthetic
+   Typography: Playfair Display (headings) + Inter (body)
+   Brand: #8B2332 burgundy
+   ============================================ */
+
+:root {
+  /* ── Brand Palette ── */
+  --brand-50: #fdf2f4;
+  --brand-100: #fce7eb;
+  --brand-200: #f9d0d8;
+  --brand-300: #f4a8b8;
+  --brand-400: #ec7a91;
+  --brand-500: #df4d6b;
+  --brand-600: #c72d53;
+  --brand-700: #8B2332;
+  --brand-800: #6B1A26;
+  --brand-900: #4a1019;
+
+  /* ── Warm Neutrals ── */
+  --cream-50: #fefdfb;
+  --cream-100: #fcfaf7;
+  --cream-200: #f7f5f0;
+  --cream-300: #f0ece4;
+  --cream-400: #e5dfd3;
+  --cream-500: #d4cbb8;
+
+  /* ── Rich Darks (warm undertone) ── */
+  --charcoal-50: #f7f6f5;
+  --charcoal-100: #e8e6e3;
+  --charcoal-200: #d1ccc7;
+  --charcoal-300: #a39d95;
+  --charcoal-400: #7a7570;
+  --charcoal-500: #5a5550;
+  --charcoal-600: #45403b;
+  --charcoal-700: #352f2b;
+  --charcoal-800: #292420;
+  --charcoal-900: #1a1714;
+
+  /* ── Semantic Text ── */
+  --text-primary: var(--charcoal-900);
+  --text-body: var(--charcoal-700); /* Darker body text */
+  --text-muted: var(--charcoal-500); /* Darker muted text */
+  --text-faint: var(--charcoal-400); /* Darker faint text */
+
+  /* ── Warm Shadows ── */
+  --shadow-xs: 0 1px 2px rgba(26, 23, 20, 0.05);
+  --shadow-sm: 0 1px 3px rgba(26, 23, 20, 0.07), 0 1px 2px rgba(26, 23, 20, 0.04);
+  --shadow-md: 0 4px 12px rgba(26, 23, 20, 0.08), 0 2px 4px rgba(26, 23, 20, 0.04);
+  --shadow-lg: 0 12px 28px rgba(26, 23, 20, 0.10), 0 4px 8px rgba(26, 23, 20, 0.05);
+  --shadow-xl: 0 24px 48px rgba(26, 23, 20, 0.12), 0 8px 16px rgba(26, 23, 20, 0.06);
+  --shadow-brand: 0 4px 14px rgba(139, 35, 50, 0.18), 0 2px 4px rgba(139, 35, 50, 0.10);
+  --shadow-brand-lg: 0 12px 32px rgba(139, 35, 50, 0.22), 0 4px 8px rgba(139, 35, 50, 0.12);
+
+  /* ── Motion ── */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+  --duration-slower: 600ms;
+
+  /* ── Radius ── */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-full: 9999px;
+}
+
+/* ============================================
+   Base Styles
+   ============================================ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--text-body);
+  background-color: var(--cream-200);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.65;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ============================================
+   Typography
+   ============================================ */
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+h1, h2, h3, .heading {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  color: var(--text-primary);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Allow color override in dark contexts */
+.text-white h1, .text-white h2, .text-white h3,
+h1.text-white, h2.text-white, h3.text-white,
+h1.text-cream, h2.text-cream, h3.text-cream {
+  color: inherit;
+}
+
+/* ============================================
+   Brand Strip
+   ============================================ */
+
+.brand-strip {
+  height: 3px;
+  background: linear-gradient(90deg, var(--brand-800), var(--brand-600), var(--brand-800));
+}
+
+/* Line clamp utilities */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ============================================
+   Section Accent (decorative bar before headings)
+   ============================================ */
+
+.section-accent::before {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: var(--brand-700);
+  margin-bottom: 0.75rem;
+  border-radius: 2px;
+}
+
+/* ============================================
+   Focus States — Accessibility
+   ============================================ */
+
+*:focus-visible {
+  outline: 2px solid var(--brand-700);
+  outline-offset: 2px;
+}
+
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ============================================
+   Buttons
+   ============================================ */
+
+.brand-button {
+  @apply px-7 py-3.5 text-white rounded-full font-semibold text-sm tracking-wide
+         active:scale-[0.97]
+         focus-visible:ring-2 focus-visible:ring-[#8B2332] focus-visible:ring-offset-2;
+  min-height: 48px;
+  background: var(--charcoal-900);
+  transition: all var(--duration-normal) var(--ease-out-expo);
+}
+
+.brand-button:hover {
+  background: var(--charcoal-800);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-1px);
+}
+
+.brand-button-outline {
+  @apply px-7 py-3.5 border-2 rounded-full font-semibold text-sm tracking-wide
+         active:scale-[0.97]
+         focus-visible:ring-2 focus-visible:ring-[#8B2332] focus-visible:ring-offset-2;
+  min-height: 48px;
+  border-color: var(--charcoal-900);
+  color: var(--charcoal-900);
+  transition: all var(--duration-normal) var(--ease-out-expo);
+}
+
+.brand-button-outline:hover {
+  background: var(--charcoal-900);
+  color: white;
+}
+
+.brand-button-primary {
+  @apply px-7 py-3.5 text-white rounded-full font-semibold text-sm tracking-wide
+         active:scale-[0.97]
+         focus-visible:ring-2 focus-visible:ring-[#8B2332] focus-visible:ring-offset-2;
+  min-height: 48px;
+  background: var(--brand-700);
+  box-shadow: var(--shadow-brand);
+  transition: all var(--duration-normal) var(--ease-out-expo);
+}
+
+.brand-button-primary:hover {
+  background: var(--brand-600);
+  box-shadow: var(--shadow-brand-lg);
+  transform: translateY(-1px);
+}
+
+/* ============================================
+   Links
+   ============================================ */
+
+.brand-link {
+  @apply font-semibold;
+  color: var(--brand-700);
+  text-decoration: none;
+  position: relative;
+  transition: color var(--duration-fast) ease-out;
+}
+
+.brand-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--brand-700);
+  transition: width var(--duration-normal) var(--ease-out-expo);
+}
+
+.brand-link:hover {
+  color: var(--brand-600);
+}
+
+.brand-link:hover::after {
+  width: 100%;
+}
+
+/* ============================================
+   Cards
+   ============================================ */
+
+.recipe-card {
+  @apply bg-white overflow-hidden cursor-pointer;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--duration-normal) var(--ease-out-expo);
+}
+
+.recipe-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+.recipe-card:active {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.featured-card {
+  @apply overflow-hidden cursor-pointer relative;
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-md);
+  transition: all var(--duration-slow) var(--ease-out-expo);
+}
+
+.featured-card:hover {
+  box-shadow: var(--shadow-xl);
+  transform: translateY(-4px);
+}
+
+.featured-card:hover img {
+  transform: scale(1.03);
+}
+
+/* ============================================
+   Icon Containers
+   ============================================ */
+
+.icon-container {
+  @apply flex items-center justify-center;
+  transition: all var(--duration-normal) var(--ease-out-expo);
+}
+
+.icon-container-sm {
+  @apply w-10 h-10 rounded-xl;
+}
+
+.icon-container-md {
+  @apply w-12 h-12 rounded-xl;
+}
+
+.icon-container-lg {
+  @apply w-14 h-14 rounded-2xl;
+}
+
+.icon-container-xl {
+  @apply w-16 h-16 rounded-2xl;
+}
+
+/* ============================================
+   Section & Layout
+   ============================================ */
+
+.section-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  @apply text-2xl md:text-3xl font-bold mb-6;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.section-subtitle {
+  color: var(--text-muted);
+  @apply text-sm md:text-base mt-1;
+}
+
+.section-overline {
+  @apply text-xs font-bold uppercase tracking-[0.15em];
+  color: var(--brand-700);
+}
+
+/* ============================================
+   Pills / Tags
+   ============================================ */
+
+.pill {
+  @apply px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  transition: all var(--duration-normal) var(--ease-out-expo);
+}
+
+.pill-default {
+  background: var(--cream-300);
+  color: var(--text-body);
+}
+
+.pill-default:hover {
+  background: var(--brand-700);
+  color: white;
+  box-shadow: var(--shadow-brand);
+}
+
+.pill-active {
+  background: var(--brand-700);
+  color: white;
+  box-shadow: var(--shadow-brand);
+}
+
+/* ============================================
+   Navigation
+   ============================================ */
+
+.nav-link {
+  @apply px-4 py-2 rounded-lg text-sm font-medium
+         focus-visible:ring-2 focus-visible:ring-[#8B2332];
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-body);
+  transition: all var(--duration-fast) ease-out;
+}
+
+.nav-link:hover {
+  background: var(--cream-300);
+  color: var(--text-primary);
+}
+
+.nav-link-active {
+  background: var(--brand-50);
+  color: var(--brand-700);
+  font-weight: 600;
+}
+
+/* ============================================
+   Form Elements
+   ============================================ */
+
+.input-field {
+  @apply w-full px-4 py-3 border rounded-xl
+         focus:border-[#8B2332] focus:ring-2 focus:ring-[#8B2332]/20;
+  min-height: 48px;
+  border-color: var(--cream-400);
+  transition: all var(--duration-fast) ease-out;
+}
+
+/* ============================================
+   Badges
+   ============================================ */
+
+.badge-easy {
+  @apply inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold
+         bg-emerald-50 text-emerald-700 border border-emerald-100;
+}
+
+.badge-medium {
+  @apply inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold
+         bg-amber-50 text-amber-700 border border-amber-100;
+}
+
+.badge-hard {
+  @apply inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold
+         bg-rose-50 text-rose-700 border border-rose-100;
+}
+
+/* ============================================
+   Scrollbar & Utility
+   ============================================ */
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* ============================================
+   Gradients & Overlays
+   ============================================ */
+
+.hero-gradient {
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(168, 56, 74, 0.3) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 100%, rgba(74, 16, 25, 0.4) 0%, transparent 50%),
+    linear-gradient(160deg, #9B2C3D 0%, #8B2332 25%, #6B1A26 60%, #4a1019 100%);
+}
+
+.hero-dark-gradient {
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(139, 35, 50, 0.12) 0%, transparent 50%),
+    linear-gradient(160deg, #292420 0%, #1a1714 100%);
+}
+
+.image-overlay-bottom {
+  background: linear-gradient(to top, rgba(26, 23, 20, 0.85) 0%, rgba(26, 23, 20, 0.4) 40%, transparent 70%);
+}
+
+.image-overlay-full {
+  background: linear-gradient(to top, rgba(26, 23, 20, 0.7) 0%, rgba(26, 23, 20, 0.3) 50%, transparent 100%);
+}
+
+/* ============================================
+   Paper Texture (subtle warmth)
+   ============================================ */
+
+.paper-texture {
+  position: relative;
+}
+
+.paper-texture::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.4;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4' viewBox='0 0 4 4'%3E%3Cpath fill='%23b8a88a' fill-opacity='0.12' d='M1 3h1v1H1V3zm2-2h1v1H3V1z'%3E%3C/path%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ============================================
+   Dropdown Animation (CSS fallback)
+   ============================================ */
+
+@keyframes dropdown-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.dropdown-enter {
+  animation: dropdown-in 0.2s var(--ease-out-expo);
+}
+
+/* ============================================
+   Skeleton Loading
+   ============================================ */
+
+.skeleton {
+  @apply rounded-lg;
+  background: linear-gradient(90deg, var(--cream-300) 25%, var(--cream-200) 50%, var(--cream-300) 75%);
+  background-size: 200% 100%;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes skeleton-pulse {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ============================================
+   Warm Dividers
+   ============================================ */
+
+.divider-warm {
+  border-color: var(--cream-400);
+}
+
+.divider-brand {
+  border-color: var(--brand-100);
+}
